@@ -1,0 +1,38 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "supascribe/popup",
+	"version": "1.0.0",
+	"title": "Popup for Substack",
+	"category": "supascribe",
+	"description": "Show a Substack newsletter popup on this page.",
+	"keywords": [
+		"substack",
+		"embed",
+		"newsletter",
+		"supascribe",
+		"email",
+		"subscribe",
+		"popup",
+		"modal",
+		"lightbox",
+		"exit intent"
+	],
+	"textdomain": "embeds-for-substack",
+	"attributes": {
+		"widgetId": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"spacing": {
+			"margin": false
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"render": "file:./render.php"
+}

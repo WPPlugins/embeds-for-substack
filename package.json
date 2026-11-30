@@ -1,0 +1,25 @@
+{
+  "name": "supascribe-wordpress",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Supascribe for WordPress: Substack subscribe forms, popups, feeds and buttons as native blocks.",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "wp-scripts build --webpack-src-dir=src --webpack-copy-php",
+    "start": "wp-scripts start --webpack-src-dir=src --webpack-copy-php",
+    "lint:js": "wp-scripts lint-js src admin/js",
+    "lint:css": "wp-scripts lint-style admin/css",
+    "make-pot": "wp i18n make-pot . languages/embeds-for-substack.pot --exclude=node_modules,vendor,tests,build",
+    "env": "wp-env",
+    "zip": "bash bin/build-zip.sh",
+    "mock": "node tests/mock-server/server.mjs",
+    "e2e": "node tests/e2e/run.mjs",
+    "shots": "node tests/e2e/listing-shots.mjs"
+  },
+  "devDependencies": {
+    "@wordpress/env": "^10.10.0",
+    "@wordpress/scripts": "27.9.0",
+    "playwright-core": "^1.48.0",
+    "typescript": "^5.4.5"
+  }
+}

@@ -1,0 +1,67 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "supascribe/button",
+	"version": "1.0.0",
+	"title": "Subscribe Button for Substack",
+	"category": "supascribe",
+	"description": "A button that opens your Substack popup when clicked.",
+	"keywords": [
+		"substack",
+		"embed",
+		"newsletter",
+		"supascribe",
+		"email",
+		"subscribe",
+		"button",
+		"cta",
+		"popup"
+	],
+	"textdomain": "embeds-for-substack",
+	"attributes": {
+		"widgetId": {
+			"type": "string",
+			"default": ""
+		},
+		"text": {
+			"type": "string",
+			"default": ""
+		},
+		"justify": {
+			"type": "string",
+			"default": "left",
+			"enum": [
+				"left",
+				"center",
+				"right"
+			]
+		}
+	},
+	"supports": {
+		"html": false,
+		"color": {
+			"background": true,
+			"text": true,
+			"gradients": true
+		},
+		"typography": {
+			"fontSize": true
+		},
+		"spacing": {
+			"padding": true,
+			"margin": [
+				"top",
+				"bottom"
+			]
+		},
+		"__experimentalBorder": {
+			"radius": true,
+			"color": true,
+			"width": true,
+			"style": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"render": "file:./render.php"
+}

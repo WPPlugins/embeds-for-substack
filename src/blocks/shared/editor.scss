@@ -1,0 +1,118 @@
+@import "../../common/common";
+
+.supascribe-preview {
+	position: relative;
+	min-height: 60px;
+
+	iframe {
+		display: block;
+		width: 100%;
+		border: 0;
+	}
+}
+
+// The preview is for looking at; clicks select the block instead.
+.supascribe-preview__shield {
+	position: absolute;
+	inset: 0;
+	cursor: pointer;
+}
+
+// Branded placeholder card for the empty, loading and picker states.
+.components-placeholder.supascribe-placeholder {
+	min-height: 0;
+	padding: 24px;
+	border-radius: 12px;
+	background: #fff;
+	box-shadow: inset 0 0 0 1px #e7e8ec, 0 1px 2px rgba(16, 24, 40, 0.04);
+	color: #1f2937;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+	.components-placeholder__label {
+		gap: 10px;
+		margin-bottom: 6px;
+		color: #0b0f19;
+		font-size: 15px;
+		font-weight: 600;
+
+		> svg {
+			box-sizing: content-box;
+			width: 18px;
+			height: 18px;
+			margin: 0;
+			padding: 7px;
+			border-radius: 9px;
+			background: linear-gradient(135deg, #ff7a00, #ff3d00);
+			fill: #fff;
+		}
+	}
+
+	.components-placeholder__instructions {
+		margin-bottom: 16px;
+		color: #6b7280;
+		font-size: 13px;
+		line-height: 1.5;
+	}
+
+	.components-placeholder__fieldset {
+		flex-wrap: wrap;
+		gap: 8px;
+	}
+
+	.components-button.is-primary {
+		border-radius: 8px;
+		background: #0b0f19;
+
+		&:hover:not(:disabled) {
+			background: #262b38;
+		}
+	}
+
+	.supascribe-placeholder__row {
+		width: 100%;
+		max-width: 420px;
+	}
+
+	.supascribe-placeholder__links {
+		width: 100%;
+		margin-top: 4px;
+		font-size: 13px;
+	}
+}
+
+.supascribe-inspector__links {
+	margin: 12px 0;
+}
+
+.supascribe-popup-note {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	margin: 0 0 10px;
+	color: #6b7280;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	font-size: 12px;
+	line-height: 1.4;
+}
+
+.supascribe-popup-note__tag {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	padding: 2px 8px;
+	border-radius: 6px;
+	background: #fff1ea;
+	color: #c4320a;
+	font-weight: 600;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	font-size: 11px;
+
+	&::before {
+		content: "";
+		width: 6px;
+		height: 6px;
+		border-radius: 50%;
+		background: #ff4d00;
+	}
+}

@@ -1,0 +1,49 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "supascribe/subscribe",
+	"version": "1.0.0",
+	"title": "Subscribe Form for Substack",
+	"category": "supascribe",
+	"description": "A subscribe form that adds readers straight to your Substack list.",
+	"keywords": [
+		"substack",
+		"embed",
+		"newsletter",
+		"supascribe",
+		"email",
+		"subscribe",
+		"form",
+		"signup",
+		"opt-in"
+	],
+	"textdomain": "embeds-for-substack",
+	"attributes": {
+		"widgetId": {
+			"type": "string",
+			"default": ""
+		},
+		"justify": {
+			"type": "string",
+			"default": "left",
+			"enum": [
+				"left",
+				"center",
+				"right"
+			]
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		],
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"render": "file:./render.php"
+}
